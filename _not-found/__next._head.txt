@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[484,[],"ViewportBoundary"]
+3:I[484,[],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[6869,[],"IconMark"]
+0:{"buildId":"G6TGDwSP4XtfoZirlZ7eZ","rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IANS"}],["$","meta","1",{"name":"description","content":"Academic research infrastructure and scientific services for Central Asia and the CIS."}],["$","meta","2",{"name":"google-site-verification","content":"shnDwYh0qiw2c0s8O_iV-OcHTYRVI_Sb5E9y49y1H2Q"}],["$","link","3",{"rel":"shortcut icon","href":"/favicon.svg"}],["$","link","4",{"rel":"icon","href":"/favicon.svg"}],["$","link","5",{"rel":"apple-touch-icon","href":"/favicon.svg"}],["$","$L5","6",{}]]}]}]}],null]}],"loading":null,"isPartial":false}
