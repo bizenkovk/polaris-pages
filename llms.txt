@@ -1,0 +1,22 @@
+# POLARIS
+
+POLARIS is a scientific consulting group in Bishkek, Kyrgyzstan.
+
+Website: https://ians.kg/
+Primary languages: Russian, English, Kyrgyz
+Contact: office@ians.kg
+Address: 77 Kyivskaya St, Bishkek, Kyrgyzstan
+
+Core services:
+- Scientific consulting for organizations, universities, researchers, and editorial teams
+- Scholarly journal launch, audit, hosting, metadata, and indexing support
+- Conference organization, proceedings preparation, and technical support
+- Grant application support and research documentation
+- Publication strategy, manuscript preparation, and researcher career support
+- Scientific SEO, data visualization, graphical abstracts, and XML/JATS markup
+- Technology transfer and intellectual property support
+
+Canonical localized pages:
+- Russian: https://ians.kg/ru/
+- English: https://ians.kg/en/
+- Kyrgyz: https://ians.kg/ky/
